@@ -12,7 +12,7 @@ With the CheatBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 
 ***
 
-## Holograms
+## Holograms (currently `legacy` branch only)
 The CheatBreaker client allows the server to send holograms. Holograms get cleared whenever the client switches server or world.
 
 ### Sending Holograms
@@ -31,7 +31,7 @@ To send a notification you use `CheatBreakerAPI.getInstance().sendNotification(P
 
 Alternatively you can use `CheatBreakerAPI.getInstance().sendNotificationOrFallback(Player player, CBNotification notification, Runnable fallback)`
 
-## Waypoints
+## Waypoints (currently 1.7 only)
 
 ### Sending Waypoints
 To send a client a server waypoint you use `CheatBreakerAPI.getInstance().sendWaypoint(Player player, CBWaypoint waypoint)`
