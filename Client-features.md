@@ -46,7 +46,7 @@ Please note that the MiniMap is disallowed by default on all servers unless you 
 ### Allowing the Minimap
 To allow the use of the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.NEUTRAL)`
 
-### Disabling the MiniMap
+### Disabling the Minimap
 To disable the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.FORCED_OFF)`
 
 ## Cooldowns
