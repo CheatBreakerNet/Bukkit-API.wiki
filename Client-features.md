@@ -6,7 +6,8 @@ With the CheatBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 **Table of Contents:**
 * [Holograms](#holograms)
 * [Notifications](#notifications)
-* [Waypoints](#waypoints)
+* [Waypoints](#waypoints-currently-17--legacy-branch-18-only)
+* [MiniMap](#minimap-currently-17-only)
 * [Cooldowns](#cooldowns)
 * [Titles and Subtitles](#titles-and-subtitles)
 
@@ -38,6 +39,15 @@ To send a client a server waypoint you use `CheatBreakerAPI.getInstance().sendWa
 
 ### Removing Waypoints
 To remove a waypoint on the client use `CheatBreakerAPI.getInstance().removeWaypoint(Player player, CBWaypoint waypoint)`
+
+## Minimap (currently 1.7 only)
+Please note that the minimap is disallowed by default on all servers unless you send the packet that allows it
+
+### Allowing the minimap
+To allow the use of the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.NEUTRAL)`
+
+### Disabling the minimap
+To disable the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.FORCED_OFF)`
 
 ## Cooldowns
 
