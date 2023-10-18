@@ -40,13 +40,13 @@ To send a client a server waypoint you use `CheatBreakerAPI.getInstance().sendWa
 ### Removing Waypoints
 To remove a waypoint on the client use `CheatBreakerAPI.getInstance().removeWaypoint(Player player, CBWaypoint waypoint)`
 
-## Minimap (currently 1.7 only)
+## MiniMap (currently 1.7 only)
 Please note that the minimap is disallowed by default on all servers unless you send the packet that allows it
 
-### Allowing the minimap
+### Allowing the MiniMap
 To allow the use of the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.NEUTRAL)`
 
-### Disabling the minimap
+### Disabling the MiniMap
 To disable the minimap module you use `CheatBreakerAPI.getInstance().setMinimapStatus(Player player, MinimapStatus.FORCED_OFF)`
 
 ## Cooldowns
