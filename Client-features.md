@@ -10,6 +10,7 @@ With the CheatBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 * [Minimap](#minimap-currently-17-only)
 * [Cooldowns](#cooldowns)
 * [Titles and Subtitles](#titles-and-subtitles)
+* [Legacy Combat](#legacy-combat)
 
 ***
 
@@ -62,3 +63,12 @@ Like in newer Minecraft versions you can send titles and subtitles to users runn
 
 To send a client a title or subtitle you use
  `CheatBreakerAPI.getInstance().sendTitle(Player player, TitleType type, String message, Duration displayTime)`
+
+## Legacy Combat
+Sending this packet allows you to bring a more 1.7 PvP experience to your 1.8 players (legacy combat is off by default)
+
+### Enabling legacy combat
+To enable legacy combat you use `CheatBreakerAPI.getInstance().setLegacyCombat(Player player, true)`
+
+### Disabling legacy combat
+To disable legacy combat you use `CheatBreakerAPI.getInstance().setLegacyCombat(Player player, false)`
