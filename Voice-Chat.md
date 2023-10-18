@@ -1,6 +1,6 @@
 The CheatBreaker API allows you to enable voice chat for your server. Voice Data is sent to the game server and forwarded to users in the incoming players' voice channel.
 
-### Please note that this feature isn't available on Offline CheatBreaker at the moment
+### Please note that this feature isn't available on CheatBreaker at the moment
 
 ### Enabling Voice
 
