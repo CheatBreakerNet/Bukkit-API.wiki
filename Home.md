@@ -6,3 +6,5 @@
 ### CheatBreaker Bukkit API
 
 The CheatBreaker API will allow you to detect when a player is running CheatBreaker, enable and disable HUD modules, allow x-ray for your staff, and much more.
+
+Documentation has been moved to https://docs.cheatbreaker.net/category/bukkit-api
